@@ -1,0 +1,52 @@
+[
+  {
+    "alert_id": "ALT-1001",
+    "timestamp": "2026-07-01T08:14:22Z",
+    "event_source": "Suricata IDS",
+    "src_ip": "192.168.1.45",
+    "dest_ip": "185.220.101.5",
+    "dest_port": 443,
+    "description": "Outbound connection attempt to known TOR Exit Node",
+    "user": "system"
+  },
+  {
+    "alert_id": "ALT-1002",
+    "timestamp": "2026-07-01T08:22:11Z",
+    "event_source": "Windows Active Directory",
+    "src_ip": "203.0.113.88",
+    "dest_ip": "10.0.0.4",
+    "dest_port": 3389,
+    "description": "145 failed RDP login attempts followed by a successful login",
+    "user": "jsmith"
+  },
+  {
+    "alert_id": "ALT-1003",
+    "timestamp": "2026-07-01T08:31:05Z",
+    "event_source": "Sysmon",
+    "src_ip": "192.168.1.12",
+    "dest_ip": "N/A",
+    "dest_port": null,
+    "description": "Process Creation: C:\\Windows\\Temp\\svch0st.exe spawned by cmd.exe",
+    "user": "local_admin"
+  },
+  {
+    "alert_id": "ALT-1004",
+    "timestamp": "2026-07-01T08:45:50Z",
+    "event_source": "Palo Alto Firewall",
+    "src_ip": "192.168.1.110",
+    "dest_ip": "45.76.12.99",
+    "dest_port": 80,
+    "description": "Anomalous outbound data transfer: 4.2 GB sent within 5 minutes",
+    "user": "mwilson"
+  },
+  {
+    "alert_id": "ALT-1005",
+    "timestamp": "2026-07-01T08:50:12Z",
+    "event_source": "Windows Registry",
+    "src_ip": "192.168.1.15",
+    "dest_ip": "N/A",
+    "dest_port": null,
+    "description": "Registry Modification: New value added to HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+    "user": "system"
+  }
+]
